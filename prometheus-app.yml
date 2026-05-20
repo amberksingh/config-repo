@@ -1,0 +1,7 @@
+# prometheus-app.yml
+student:
+  app-name: prometheus-app service from config repo
+  max-students: 100
+
+#server:
+#  port: 8081
